@@ -25,7 +25,7 @@ const ruleOptionsEnable = {
   AI: true, // 国外AI服务
   GitHub: true, // GitHub代码托管平台
   Microsoft: true, // Microsoft服务
-  Apple: true, // Apple服务
+  Apple: false, // Apple服务
   Telegram: true, // Telegram通讯软件
   Steam: true, // Steam游戏平台
   TikTok: true, // TikTok视频平台
@@ -33,10 +33,10 @@ const ruleOptionsEnable = {
   Reddit: true, // Reddit论坛
   Meta: true, // Meta服务
   Line: true, // Line通讯软件
-  Netflix: true, // Netflix视频平台
-  Emby: true, // Emby媒体服务
-  PikPak: true, // PikPak网盘服务
-  Spotify: true, // Spotify音乐服务
+  Netflix: false, // Netflix视频平台
+  Emby: false, // Emby媒体服务
+  PikPak: false, // PikPak网盘服务
+  Spotify: false, // Spotify音乐服务
   Crypto: true, // 加密货币相关服务
   PayPal: true, // PayPal支付服务
   Patreon: true, // Patreon创作者赞助平台
@@ -329,7 +329,7 @@ const baseRuleProviders = {
 // 策略组公共配置
 const groupBaseOption = {
   timeout: 5000,
-  url: 'https://www.apple.com/library/test/success.html',
+  url: 'https://www.gstatic.com/generate_204',
   'max-failed-times': 3,
   'empty-fallback': 'REJECT',
 };
