@@ -2191,7 +2191,6 @@ function buildDnsAndHostsConfig(config, filteredProxies) {
     }),
     nameserver: foreignDns,
     'nameserver-policy': {
-      '*': 'system',
       'rule-set:private': 'system',
       'rule-set:douyin': ['180.184.1.1#DIRECT', '180.184.2.2#DIRECT'],
       'rule-set:cn': chinaDns,
