@@ -38,7 +38,7 @@ const ruleOptionsEnable = {
   PikPak: false, // PikPak网盘服务
   Spotify: false, // Spotify音乐服务
   Crypto: true, // 加密货币相关服务
-  PayPal: true, // PayPal支付服务
+  PayPal: false, // PayPal支付服务
   Patreon: true, // Patreon创作者赞助平台
   EHentai: true, // E-Hentai网站
   AdBlock: true, // 广告拦截
